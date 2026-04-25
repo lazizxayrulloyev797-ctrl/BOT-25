@@ -44,7 +44,7 @@ from telegram.ext import (
 # =====================================================
 #                   SOZLAMALAR
 # =====================================================
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "BU_YERGA_BOTFATHER_TOKENINI_QOYING")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8797376130:AAGPmiJekbXdfVBjAJCsSmmB2yuXWD_Hf7M")
 # =====================================================
 
 logging.basicConfig(
